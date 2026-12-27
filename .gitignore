@@ -1,0 +1,7 @@
+/.venv/
+/.idea/
+/data/flight_schedule/*.csv
+/data/flight_schedule/all_flights.parquet
+__pycache__/
+.DS_Store
+results/*
